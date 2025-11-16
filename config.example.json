@@ -1,0 +1,24 @@
+{
+  "tweet_url": "https://twitter.com/username/status/1234567890123456789",
+  "image_path": "data/comment_image.jpg",
+  "comment_text": "",
+  
+  "schedule_type": "hourly",
+  "schedule_interval": 1,
+  "run_immediately": true,
+  
+  "automation_method": "selenium",
+  "browser": "chrome",
+  "headless": false,
+  "wait_timeout": 30,
+  
+  "twitter_credentials": {
+    "username": "your_twitter_username",
+    "password": "your_twitter_password",
+    
+    "api_key": "your_api_key_if_using_api",
+    "api_secret": "your_api_secret_if_using_api",
+    "access_token": "your_access_token_if_using_api",
+    "access_token_secret": "your_access_token_secret_if_using_api"
+  }
+}

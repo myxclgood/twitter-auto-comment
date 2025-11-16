@@ -1,0 +1,66 @@
+{
+  "_comment_1": "=== 基本配置 ===",
+  
+  "tweet_url": "https://twitter.com/username/status/1234567890123456789",
+  "_comment_tweet_url": "要评论的推文 URL，从推文的分享按钮复制",
+  
+  "image_path": "data/comment_image.jpg",
+  "_comment_image_path": "图片路径，支持 JPG/PNG/GIF，建议小于 5MB",
+  
+  "comment_text": "",
+  "_comment_comment_text": "可选的评论文字，可以为空",
+  
+  "_comment_2": "=== 定时配置 ===",
+  
+  "schedule_type": "hourly",
+  "_comment_schedule_type": "定时类型：minute（分钟）、hourly（小时）、daily（天）",
+  
+  "schedule_interval": 1,
+  "_comment_schedule_interval": "间隔数量，例如 1 表示每 1 小时（配合 hourly）",
+  
+  "run_immediately": true,
+  "_comment_run_immediately": "启动时立即运行一次：true 或 false",
+  
+  "_comment_3": "=== 自动化方式 ===",
+  
+  "automation_method": "selenium",
+  "_comment_automation_method": "自动化方式：selenium（推荐）或 api（需要开发者账号）",
+  
+  "browser": "chrome",
+  "_comment_browser": "浏览器：chrome、firefox 或 edge（仅 Selenium 模式）",
+  
+  "headless": false,
+  "_comment_headless": "无头模式（不显示浏览器窗口）：true 或 false",
+  
+  "wait_timeout": 30,
+  "_comment_wait_timeout": "元素等待超时时间（秒），网络慢时可增加到 60",
+  
+  "_comment_4": "=== Twitter 凭证 ===",
+  
+  "twitter_credentials": {
+    "_comment_selenium": "=== Selenium 模式需要 ===",
+    "username": "your_twitter_username",
+    "_comment_username": "Twitter 用户名或注册邮箱",
+    
+    "password": "your_twitter_password",
+    "_comment_password": "Twitter 密码",
+    
+    "_comment_api": "=== API 模式需要（可选）===",
+    "api_key": "your_api_key_if_using_api",
+    "api_secret": "your_api_secret_if_using_api",
+    "access_token": "your_access_token_if_using_api",
+    "access_token_secret": "your_access_token_secret_if_using_api",
+    "_comment_api_note": "API 凭证需要从 Twitter Developer Portal 获取，详见 API_SETUP_GUIDE.md"
+  },
+  
+  "_comment_5": "=== 使用示例 ===",
+  "_example_1": "每小时评论一次：schedule_type=hourly, schedule_interval=1",
+  "_example_2": "每 5 分钟评论一次：schedule_type=minute, schedule_interval=5",
+  "_example_3": "每 2 天评论一次：schedule_type=daily, schedule_interval=2",
+  
+  "_comment_6": "=== 注意事项 ===",
+  "_warning_1": "请使用测试账号，避免主账号被封禁",
+  "_warning_2": "不要设置过于频繁的间隔，建议至少 1 小时",
+  "_warning_3": "遵守 Twitter 服务条款，不要用于垃圾信息",
+  "_warning_4": "注意：以 _ 开头的字段是注释，程序会忽略它们"
+}
